@@ -1,116 +1,121 @@
-    <!-- FOOTER SECTION -->
-    <section classs="font-montserrat">
-      <div class="container mx-auto px-8 xl:w-[1114px]">
-        <div class="-mx-[15px] my-20 flex flex-col lg:flex-row justify-center space-y-[30px] lg:space-y-0 px-[55px]">
-          <!-- FOOTER ITEM -->
-          <div class="lg:flex lg:w-1/4 justify-center px-[15px]">
-            <div class="space-y-[25px]">
-              <h3 class="text-2xl leading-[32px] font-bold tracking-[0.1px] text-[#252B42]">Get In Touch</h3>
-              <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">the quick fox jumps over the lazy dog</p>
-              <ul class="flex items-center space-x-5">
-                <li>
-                  <a href="#">
-                    <svg width="24.000000" height="24.000000" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                      <path id="Vector" d="M23.04 0L0.95 0C0.42 0 0 0.42 0 0.95L0 23.04C0 23.57 0.42 24 0.95 24L23.04 24C23.57 24 24 23.57 24 23.04L24 0.95C24 0.42 23.57 0 23.04 0ZM20.26 7L18.35 7C16.84 7 16.55 7.71 16.55 8.76L16.55 11.08L20.14 11.08L19.67 14.7L16.55 14.7L16.55 24L12.81 24L12.81 14.7L9.68 14.7L9.68 11.08L12.81 11.08L12.81 8.41C12.81 5.31 14.7 3.62 17.47 3.62C18.8 3.62 19.93 3.72 20.27 3.76L20.27 7L20.26 7Z" fill="#335BF5" fill-opacity="1.000000" fill-rule="nonzero" />
-                    </svg>
-                  </a>
-                </li>
-
-                <li>
-                  <a href="#">
-                    <svg width="23.984375" height="23.983765" viewBox="0 0 23.9844 23.9838" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                      <path id="Vector" d="M11.98 5.83C8.58 5.83 5.83 8.58 5.83 11.99C5.83 15.39 8.58 18.14 11.98 18.14C15.39 18.14 18.14 15.39 18.14 11.99C18.14 8.58 15.39 5.83 11.98 5.83ZM11.98 15.99C9.78 15.99 7.98 14.19 7.98 11.99C7.98 9.78 9.78 7.99 11.98 7.99C14.19 7.99 15.98 9.78 15.98 11.99C15.98 14.19 14.19 15.99 11.98 15.99ZM18.39 4.15C17.59 4.15 16.95 4.79 16.95 5.58C16.95 6.38 17.59 7.02 18.39 7.02C19.18 7.02 19.83 6.38 19.83 5.58C19.83 5.4 19.79 5.21 19.72 5.03C19.64 4.86 19.54 4.7 19.41 4.57C19.27 4.43 19.11 4.33 18.94 4.26C18.76 4.18 18.58 4.15 18.39 4.15ZM23.98 11.99C23.98 10.33 23.99 8.69 23.9 7.04C23.81 5.12 23.37 3.41 21.97 2.01C20.56 0.6 18.86 0.17 16.94 0.07C15.28 -0.02 13.64 0 11.99 0C10.33 0 8.69 -0.02 7.04 0.07C5.12 0.17 3.41 0.6 2.01 2.01C0.6 3.42 0.17 5.12 0.07 7.04C-0.02 8.69 0 10.33 0 11.99C0 13.64 -0.02 15.28 0.07 16.94C0.17 18.86 0.6 20.56 2.01 21.96C3.42 23.37 5.12 23.81 7.04 23.9C8.69 23.99 10.33 23.98 11.99 23.98C13.64 23.98 15.28 23.99 16.94 23.9C18.86 23.81 20.56 23.37 21.97 21.96C23.37 20.56 23.81 18.86 23.9 16.94C24 15.28 23.98 13.64 23.98 11.99ZM21.34 19.06C21.12 19.61 20.85 20.01 20.43 20.43C20.01 20.86 19.6 21.12 19.06 21.34C17.48 21.97 13.73 21.83 11.98 21.83C10.23 21.83 6.48 21.97 4.91 21.34C4.36 21.12 3.95 20.86 3.53 20.44C3.11 20.01 2.85 19.61 2.63 19.06C2 17.48 2.14 13.74 2.14 11.99C2.14 10.24 2 6.49 2.63 4.91C2.85 4.36 3.11 3.96 3.53 3.54C3.96 3.12 4.36 2.85 4.91 2.63C6.48 2.01 10.23 2.15 11.98 2.15C13.73 2.15 17.48 2.01 19.06 2.63C19.61 2.85 20.01 3.11 20.43 3.54C20.86 3.96 21.12 4.36 21.34 4.91C21.97 6.49 21.82 10.24 21.82 11.99C21.82 13.74 21.97 17.48 21.34 19.06Z" fill="#E61F5A" fill-opacity="1.000000" fill-rule="nonzero" />
-                    </svg>
-                  </a>
-                </li>
-
-                <li>
-                  <a href="#">
-                    <svg width="23.974121" height="19.764648" viewBox="0 0 23.9741 19.7646" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                      <path id="Vector" d="M23.97 2.34C23.09 2.73 22.13 3.01 21.14 3.11C22.17 2.5 22.93 1.52 23.3 0.37C22.34 0.95 21.28 1.36 20.18 1.57C19.72 1.07 19.17 0.67 18.55 0.4C17.93 0.13 17.27 -0.01 16.59 0C13.87 0 11.68 2.23 11.68 4.98C11.68 5.37 11.73 5.75 11.8 6.13C7.73 5.91 4.09 3.93 1.67 0.91C1.23 1.67 1 2.54 1 3.42C1 5.16 1.87 6.68 3.19 7.58C2.41 7.55 1.65 7.33 0.97 6.94L0.97 7.01C0.97 9.43 2.66 11.44 4.91 11.9C4.49 12.01 4.05 12.07 3.62 12.07C3.3 12.07 2.99 12.04 2.69 11.99C3.31 13.97 5.12 15.41 7.28 15.45C5.59 16.79 3.48 17.58 1.18 17.58C0.77 17.58 0.39 17.57 0 17.52C2.17 18.94 4.76 19.76 7.54 19.76C16.58 19.76 21.52 12.16 21.52 5.57C21.52 5.35 21.52 5.14 21.51 4.92C22.46 4.21 23.3 3.33 23.97 2.34Z" fill="#21A6DF" fill-opacity="1.000000" fill-rule="nonzero" />
-                    </svg>
-                  </a>
-                </li>
-
-                <li>
-                  <a href="#">
-                    <svg width="23.975830" height="17.646606" viewBox="0 0 23.9758 17.6466" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                      <path id="Vector" d="M23.47 2.75C23.33 2.22 23.06 1.73 22.69 1.34C22.32 0.95 21.86 0.67 21.35 0.53C19.48 0 11.98 0 11.98 0C11.98 0 4.48 0 2.62 0.53C2.11 0.67 1.65 0.95 1.28 1.34C0.9 1.73 0.64 2.22 0.5 2.75C0.15 4.75 -0.02 6.78 0 8.82C-0.02 10.85 0.15 12.88 0.5 14.89C0.64 15.42 0.9 15.91 1.28 16.3C1.65 16.69 2.11 16.97 2.62 17.11C4.48 17.64 11.98 17.64 11.98 17.64C11.98 17.64 19.48 17.64 21.35 17.11C21.86 16.97 22.32 16.69 22.69 16.3C23.06 15.91 23.33 15.42 23.47 14.89C23.81 12.88 23.98 10.85 23.97 8.82C23.98 6.78 23.81 4.75 23.47 2.75ZM9.59 12.6L9.59 5.04L15.81 8.82L9.59 12.6Z" fill="#E42F08" fill-opacity="1.000000" fill-rule="nonzero" />
-                    </svg>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- FOOTER ITEM -->
-          <div class="lg:flex lg:w-1/4 justify-center px-[15px]">
+     <!-- FOOTER -->
+    <section class="pt-8 md:pt-12 lg:pt-24 bg-[#2E2100] text-[#BFBCB2]">
+        <div class="container">
             <div>
-              <h3 class="mb-5 text-2xl leading-[32px] font-bold tracking-[0.1px] text-[#252B42]">Company info</h3>
-              <ul class="space-y-2.5">
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">About Us</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Carrier</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">We are hiring</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Blog</a>
-                </li>
-              </ul>
+                <!-- MAIN FOOTER -->
+                <div class="pb-[38px]">
+                    <div class="flex justify-between">
+                        <!-- Description -->
+                        <div class="lg:w-[35%]">
+                            <div class="lg:w-[267px]">
+                                <h4 class="text-2xl font-bold leading-[141.667%] text-[#FFFFFF!important] mb-[18px]">
+                                Lesson<span class="text-primary">.</span>
+                                </h4>
+                                <p class="text-sm leading-[185.714%] mb-[18px]">
+                                    Need to help for your dream Career? trust us. With Lesson, study becomes a lot easier with us.
+                                </p>
+                                <div>
+                                    <ul class="flex items-center gap-[18px]">
+                                        <li>
+                                            <a href="#">
+                                                <svg width="18" height="15" viewBox="0 0 18 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M5.64991 15C3.57026 15 1.63168 14.3864 0 13.3276C1.38535 13.4185 3.83019 13.2007 5.35087 11.7292C3.06326 11.6227 2.0316 9.8428 1.89703 9.08215C2.0914 9.15822 3.01841 9.24949 3.54172 9.03651C0.91022 8.36714 0.506525 6.02434 0.596235 5.30933C1.08964 5.65923 1.92694 5.78093 2.25587 5.75051C-0.196205 3.97059 0.685945 1.2931 1.11954 0.71501C2.87924 3.18826 5.51649 4.57733 8.7791 4.65459C8.71759 4.38089 8.6851 4.09593 8.6851 3.80325C8.6851 1.70277 10.3586 0 12.423 0C13.5016 0 14.4735 0.46484 15.1558 1.20837C15.8766 1.03703 16.9613 0.635914 17.4916 0.289047C17.2243 1.26268 16.3922 2.07488 15.8888 2.37592C15.8847 2.36563 15.893 2.38616 15.8888 2.37592C16.331 2.30807 17.5274 2.07481 18 1.74949C17.7663 2.29647 16.884 3.20591 16.16 3.71506C16.2947 9.74221 11.7492 15 5.64991 15Z" fill="white"/>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg width="9" height="15" viewBox="0 0 9 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8.41028 8.37379L8.87669 5.67961H5.95891V3.93204C5.95891 3.1948 6.36575 2.47573 7.67262 2.47573H9V0.182039C9 0.182039 7.79588 0 6.6452 0C4.24113 0 2.67125 1.29064 2.67125 3.62621V5.67961H0V8.37379H2.67125V14.8871C3.20753 14.9618 3.75618 15 4.31508 15C4.87398 15 5.42263 14.9618 5.95891 14.8871V8.37379H8.41028Z" fill="white"/>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M3.61856 1.81302C3.61856 2.81432 2.80852 3.62603 1.80928 3.62603C0.810041 3.62603 0 2.81432 0 1.81302C0 0.811715 0.810041 0 1.80928 0C2.80852 0 3.61856 0.811715 3.61856 1.81302Z" fill="white"/>
+                                                    <path d="M0.247423 4.95868H3.34021V15H0.247423V4.95868Z" fill="white"/>
+                                                    <path d="M8.31959 4.95868H5.2268V15H8.31959C8.31959 15 8.31959 11.8388 8.31959 9.86235C8.31959 8.67602 8.69766 7.4845 10.2062 7.4845C11.911 7.4845 11.9008 9.037 11.8928 10.2397C11.8824 11.8119 11.9072 13.4163 11.9072 15H15V9.70041C14.9738 6.31647 14.1508 4.75723 11.4433 4.75723C9.8354 4.75723 8.83871 5.53935 8.31959 6.24696V4.95868Z" fill="white"/>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12.75 3.375C12.75 3.99632 12.2463 4.5 11.625 4.5C11.0037 4.5 10.5 3.99632 10.5 3.375C10.5 2.75368 11.0037 2.25 11.625 2.25C12.2463 2.25 12.75 2.75368 12.75 3.375Z" fill="white"/>
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 11.25C9.57107 11.25 11.25 9.57107 11.25 7.5C11.25 5.42893 9.57107 3.75 7.5 3.75C5.42893 3.75 3.75 5.42893 3.75 7.5C3.75 9.57107 5.42893 11.25 7.5 11.25ZM7.5 9.75C8.74264 9.75 9.75 8.74264 9.75 7.5C9.75 6.25736 8.74264 5.25 7.5 5.25C6.25736 5.25 5.25 6.25736 5.25 7.5C5.25 8.74264 6.25736 9.75 7.5 9.75Z" fill="white"/>
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M0 7.2C0 4.67976 0 3.41965 0.490471 2.45704C0.921901 1.61031 1.61031 0.921901 2.45704 0.490471C3.41965 0 4.67976 0 7.2 0H7.8C10.3202 0 11.5804 0 12.543 0.490471C13.3897 0.921901 14.0781 1.61031 14.5095 2.45704C15 3.41965 15 4.67976 15 7.2V7.8C15 10.3202 15 11.5804 14.5095 12.543C14.0781 13.3897 13.3897 14.0781 12.543 14.5095C11.5804 15 10.3202 15 7.8 15H7.2C4.67976 15 3.41965 15 2.45704 14.5095C1.61031 14.0781 0.921901 13.3897 0.490471 12.543C0 11.5804 0 10.3202 0 7.8V7.2ZM7.2 1.5H7.8C9.08487 1.5 9.95831 1.50117 10.6334 1.55633C11.2911 1.61006 11.6274 1.70745 11.862 1.82698C12.4265 2.1146 12.8854 2.57354 13.173 3.13803C13.2926 3.37263 13.3899 3.70893 13.4437 4.36656C13.4988 5.04169 13.5 5.91513 13.5 7.2V7.8C13.5 9.08487 13.4988 9.95831 13.4437 10.6334C13.3899 11.2911 13.2926 11.6274 13.173 11.862C12.8854 12.4265 12.4265 12.8854 11.862 13.173C11.6274 13.2926 11.2911 13.3899 10.6334 13.4437C9.95831 13.4988 9.08487 13.5 7.8 13.5H7.2C5.91513 13.5 5.04169 13.4988 4.36656 13.4437C3.70893 13.3899 3.37263 13.2926 3.13803 13.173C2.57354 12.8854 2.1146 12.4265 1.82698 11.862C1.70745 11.6274 1.61006 11.2911 1.55633 10.6334C1.50117 9.95831 1.5 9.08487 1.5 7.8V7.2C1.5 5.91513 1.50117 5.04169 1.55633 4.36656C1.61006 3.70893 1.70745 3.37263 1.82698 3.13803C2.1146 2.57354 2.57354 2.1146 3.13803 1.82698C3.37263 1.70745 3.70893 1.61006 4.36656 1.55633C5.04169 1.50117 5.91513 1.5 7.2 1.5Z" fill="white"/>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Company -->
+                        <div class="lg:w-1/5">
+                            <div>
+                                <div class="mb-7">
+                                    <h5 class="font-semibold text-[#FFFFFF!important] leading-[175%] mb-[14px]">Company</h5>
+                                    <div class="bg-[#59554B] w-[130px] h-[1px]"></div> <!-- LINE -->
+                                </div>
+                                <ul class="space-y-3">
+                                    <li><a class="text-sm leading-[185.714%]" href="#">About Us</a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">Features</a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">Our Pricing</a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">Latest News</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Support -->
+                        <div class="lg:w-1/5">
+                            <div>
+                                <div class="mb-7">
+                                    <h5 class="font-semibold text-[#FFFFFF!important] leading-[175%] mb-[14px]">Support</h5>
+                                    <div class="bg-[#59554B] w-[130px] h-[1px]"></div> <!-- LINE -->
+                                </div>
+                                <ul class="space-y-3">
+                                    <li><a class="text-sm leading-[185.714%]" href="#">FAQ's</a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">Terms & Conditions</a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">Privacy Policy</a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">Contact Us</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Address -->
+                        <div class="lg:w-1/5">
+                            <div>
+                                <div class="mb-7">
+                                    <h5 class="font-semibold text-[#FFFFFF!important] leading-[175%] mb-[14px]">Address</h5>
+                                    <div class="bg-[#59554B] w-[130px] h-[1px]"></div> <!-- LINE -->
+                                </div>
+                                <ul class="space-y-3">
+                                    <li><a class="text-sm leading-[185.714%]" href="#">
+                                        <span class="text-white font-semibold">Location: </span>
+                                        27 Division St, New York, NY 10002, USA
+                                    </a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">
+                                        <span class="text-white font-semibold">Email: </span> email@gmail.com
+                                    </a></li>
+                                    <li><a class="text-sm leading-[185.714%]" href="#">
+                                        <span class="text-white font-semibold">Phone: </span>+ 000 1234 567 890
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[1px] bg-[#59554B]"></div> <!-- LINE -->
+                <!-- COPYRIGHT -->
+                <div class="py-7">
+                    <p class="text-sm text-center leading-[185.714%] text-[#807D74]">Copyright ©2022 webdesign.gdn All rights reserved</p>
+                </div>
             </div>
-          </div>
-
-          <!-- FOOTER ITEM -->
-          <div class="lg:flex lg:w-1/4 justify-center px-[15px]">
-            <div>
-              <h3 class="mb-5 text-2xl leading-[32px] font-bold tracking-[0.1px] text-[#252B42]">Features</h3>
-              <ul class="space-y-2.5">
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Business Marketing</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">User Analytic</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Live Chat</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Unlimited Support</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- FOOTER ITEM -->
-          <div class="lg:flex lg:w-1/4 justify-end px-[15px]">
-            <div>
-              <h3 class="mb-5 text-2xl leading-[32px] font-bold tracking-[0.1px] text-[#252B42]">Resources</h3>
-              <ul class="space-y-2.5">
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">IOS & Android</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Watch a Demo</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Customers</a>
-                </li>
-                <li>
-                  <a href="#" class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">API</a>
-                </li>
-              </ul>
-            </div>
-          </div>
         </div>
-      </div>
-      <div class="bg-[#FAFAFA] py-[25px]">
-        <h6 class="text-center text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Made With Love By Mazhar. All Right Reserved</h6>
-      </div>
     </section>
+    
     <?php wp_footer(); ?>
 </body>
 </html>

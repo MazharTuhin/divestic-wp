@@ -17,3 +17,11 @@ function rrf_theme_files() {
     wp_enqueue_script('main-scripts', get_template_directory_uri() . '/assets/js/script.js', array(), true);
 }
 add_action('wp_enqueue_scripts', 'rrf_theme_files');
+
+function rrf_theme_basic_setup() {
+    // Register Navigation Menus
+    register_nav_menus(array(
+        'primary' => 'Primary Menu'
+    ));
+}
+add_action('init', 'rrf_theme_basic_setup');

@@ -1,1 +1,73 @@
-@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;1,400;1,600&family=Sen:wght@400..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-poppins: "Poppins", sans-serif;
+    --font-sen: "Sen", sans-serif;
+    --color-grey: #5F5B53;
+    --color-dark: #171100;
+    --color-primary: #FFB900;
+}
+
+body {
+    @apply font-poppins text-grey;
+}
+
+h1, h2, h3, h4, h5 {
+    @apply font-sen text-dark;
+}
+
+.container {
+  @apply max-w-[1210px] px-5 mx-auto;  
+}
+
+.section-heading {
+    @apply text-[38px] font-bold leading-[126.316%] tracking-[-0.76px] mb-4;
+}
+
+.rrf-menu > div > ul {
+    @apply flex flex-col lg:flex-row items-center gap-7 lg:gap-0;
+}
+
+.rrf-menu > div > ul li a {
+    @apply block px-4 py-2 leading-[175%] transition duration-300;
+}
+
+.rrf-menu > div > ul .rrf-menu-btn {
+    @apply cursor-pointer bg-dark h-[50px] w-[144px] leading-[175%] font-semibold inline-flex items-center justify-center text-white rounded-[24.5px] py-[11px] px-[41px];
+}
+
+.rrf-menu > div > ul li {
+    @apply relative;
+}
+
+.rrf-menu > div > ul li ul {
+    @apply absolute flex-col w-48 opacity-0 invisible transition;
+}
+
+.rrf-menu > div > ul li:hover ul {
+    @apply opacity-100 visible;
+}
+
+.rrf-menu > div > ul li ul li a
+{
+    @apply bg-dark text-white hover:bg-[#FFB900];
+}
+
+.rrf-menu > div > ul li ul ul {
+    @apply left-full top-0;
+}
+
+.rrf-menu > div > ul li:hover ul ul {
+    @apply opacity-0 invisible;
+}
+
+.rrf-menu > div > ul li ul li:hover ul {
+    @apply opacity-100 visible;
+}
+
+
+.rrf-menu > div > ul li:hover > a {
+    @apply bg-[#ffb900] text-dark;
+}
+

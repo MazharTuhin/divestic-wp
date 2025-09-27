@@ -1,397 +1,424 @@
 <?php get_header(); ?>
     
-    <!-- HERO SECTION -->
-      <div class="py-20 lg:py-[125px]">
-        <div class="container mx-auto px-8 xl:w-[1114px]">
-          <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-7/12 text-center lg:text-left">
-              <h1 class="mb-10 lg:mb-[35px] text-[40px] lg:text-[58px] leading-[57px] lg:leading-[80px] font-bold lg:font-extrabold tracking-[0.2px] text-[#252B42] uppercase">
-                EMPOWER <br />
-                YOUR BUSINESS
-              </h1>
-              <p class="mb-[35px] text-xl font-medium text-[#737373]">
-                We know how large objects will act, <br class="hidden lg:inline"> but things on a small scale<span class="lg:hidden"> just do not act that way</span>.
-              </p>
-              <div class="flex flex-col lg:flex-row space-y-[25px] lg:space-y-0 items-center">
-                <a href="#" class="lg:mr-2.5 inline-block rounded-full border border-[#FFA62B] bg-[#FFA62B] px-9 py-2.5 text-sm font-bold text-white hover:bg-white hover:text-[#FFA62B]">Get Quote Now</a>
-                <a href="#" class="inline-block rounded-full border border-[#00A0C1] bg-white px-9 py-2.5 text-sm font-bold text-[#00A0C1] hover:bg-[#00A0C1] hover:text-white">Learn More</a>
-              </div>
+    <!-- HERO -->
+        <section class="pt-16 pb-[65px]">
+            <div class="container">
+                <div class="flex flex-col lg:flex-row gap-12 lg:gap-[30px]">
+                    <div class="lg:w-1/2 lg:relative flex flex-col-reverse md:flex-row gap-5 lg:gap-0 items-center justify-center lg:justify-start">
+                        <!-- Course Card -->
+                        <div class="bg-white shadow-[0px_16px_32px_0px_rgba(0,0,0,0.05)] rounded-xl w-[270px] h-[244px] lg:absolute p-6 right-0 bottom-12 shrink-0">
+                            <div class="flex flex-col gap-[14px]">
+                                <div>
+                                    <div class="flex items-center gap-4">
+                                        <div class="bg-[#FFF9E8] h-12 w-12 rounded-full inline-flex items-center justify-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M0.75 8.25V21H23.25V8.25H0.75ZM12.75 18H5.25C5.05109 18 4.86032 17.921 4.71967 17.7803C4.57902 17.6397 4.5 17.4489 4.5 17.25C4.5 17.0511 4.57902 16.8603 4.71967 16.7197C4.86032 16.579 5.05109 16.5 5.25 16.5H12.75C12.9489 16.5 13.1397 16.579 13.2803 16.7197C13.421 16.8603 13.5 17.0511 13.5 17.25C13.5 17.4489 13.421 17.6397 13.2803 17.7803C13.1397 17.921 12.9489 18 12.75 18ZM18.75 15H5.25C5.05109 15 4.86032 14.921 4.71967 14.7803C4.57902 14.6397 4.5 14.4489 4.5 14.25C4.5 14.0511 4.57902 13.8603 4.71967 13.7197C4.86032 13.579 5.05109 13.5 5.25 13.5H18.75C18.9489 13.5 19.1397 13.579 19.2803 13.7197C19.421 13.8603 19.5 14.0511 19.5 14.25C19.5 14.4489 19.421 14.6397 19.2803 14.7803C19.1397 14.921 18.9489 15 18.75 15ZM18.75 12H5.25C5.05109 12 4.86032 11.921 4.71967 11.7803C4.57902 11.6397 4.5 11.4489 4.5 11.25C4.5 11.0511 4.57902 10.8603 4.71967 10.7197C4.86032 10.579 5.05109 10.5 5.25 10.5H18.75C18.9489 10.5 19.1397 10.579 19.2803 10.7197C19.421 10.8603 19.5 11.0511 19.5 11.25C19.5 11.4489 19.421 11.6397 19.2803 11.7803C19.1397 11.921 18.9489 12 18.75 12Z" fill="#FFB900"/>
+                                                <path d="M0.75 3V6.75H23.25V3H0.75ZM3 5.625C2.85166 5.625 2.70666 5.58101 2.58332 5.4986C2.45999 5.41619 2.36386 5.29906 2.30709 5.16201C2.25032 5.02497 2.23547 4.87417 2.26441 4.72868C2.29335 4.5832 2.36478 4.44956 2.46967 4.34467C2.57456 4.23978 2.7082 4.16835 2.85368 4.13941C2.99917 4.11047 3.14997 4.12532 3.28701 4.18209C3.42406 4.23886 3.54119 4.33499 3.6236 4.45832C3.70601 4.58166 3.75 4.72666 3.75 4.875C3.75 5.07391 3.67098 5.26468 3.53033 5.40533C3.38968 5.54598 3.19891 5.625 3 5.625ZM5.25 5.625C5.10166 5.625 4.95666 5.58101 4.83332 5.4986C4.70999 5.41619 4.61386 5.29906 4.55709 5.16201C4.50032 5.02497 4.48547 4.87417 4.51441 4.72868C4.54335 4.5832 4.61478 4.44956 4.71967 4.34467C4.82456 4.23978 4.9582 4.16835 5.10368 4.13941C5.24917 4.11047 5.39997 4.12532 5.53701 4.18209C5.67406 4.23886 5.79119 4.33499 5.8736 4.45832C5.95601 4.58166 6 4.72666 6 4.875C6 5.07391 5.92098 5.26468 5.78033 5.40533C5.63968 5.54598 5.44891 5.625 5.25 5.625ZM7.5 5.625C7.35166 5.625 7.20666 5.58101 7.08332 5.4986C6.95999 5.41619 6.86386 5.29906 6.80709 5.16201C6.75032 5.02497 6.73547 4.87417 6.76441 4.72868C6.79335 4.5832 6.86478 4.44956 6.96967 4.34467C7.07456 4.23978 7.2082 4.16835 7.35368 4.13941C7.49917 4.11047 7.64997 4.12532 7.78701 4.18209C7.92406 4.23886 8.04119 4.33499 8.1236 4.45832C8.20601 4.58166 8.25 4.72666 8.25 4.875C8.25 5.07391 8.17098 5.26468 8.03033 5.40533C7.88968 5.54598 7.69891 5.625 7.5 5.625Z" fill="#FFB900"/>
+                                            </svg>
+                                        </div>
+                                        <div class="">
+                                            <p class="text-sm leading-[185.714%]">20 Courses</p>
+                                            <h5 class="leading-[166.667%] text-lg font-semibold">UI/UX Design</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-4">
+                                        <div class="bg-[#FCEFFF] h-12 w-12 rounded-full inline-flex items-center justify-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M0.75 8.25V21H23.25V8.25H0.75ZM10.3286 16.7569C10.3956 16.8307 10.4472 16.9171 10.4804 17.0111C10.5136 17.1051 10.5277 17.2048 10.5219 17.3043C10.5161 17.4038 10.4906 17.5012 10.4467 17.5907C10.4029 17.6802 10.3417 17.7601 10.2666 17.8257C10.1915 17.8913 10.1041 17.9412 10.0095 17.9726C9.91491 18.004 9.81499 18.0163 9.7156 18.0086C9.61622 18.001 9.51935 17.9736 9.43067 17.9281C9.34199 17.8825 9.26327 17.8198 9.19913 17.7435L6.1425 14.2448L9.19987 10.7573C9.26397 10.6805 9.34276 10.6174 9.4316 10.5716C9.52044 10.5258 9.61755 10.4982 9.71721 10.4904C9.81687 10.4827 9.91708 10.4949 10.0119 10.5264C10.1068 10.558 10.1944 10.6081 10.2696 10.674C10.3448 10.7399 10.4061 10.8201 10.4498 10.91C10.4935 10.9999 10.5189 11.0976 10.5243 11.1974C10.5297 11.2972 10.5151 11.3971 10.4814 11.4912C10.4477 11.5853 10.3955 11.6717 10.3279 11.7454L8.13525 14.2463L10.3286 16.7569ZM14.8286 17.7435C14.7645 17.8198 14.6858 17.8825 14.5971 17.9281C14.5084 17.9736 14.4115 18.001 14.3121 18.0086C14.2128 18.0163 14.1128 18.004 14.0182 17.9726C13.9236 17.9412 13.8362 17.8913 13.7612 17.8257C13.6861 17.7601 13.6248 17.6802 13.581 17.5907C13.5372 17.5012 13.5116 17.4038 13.5058 17.3043C13.5 17.2048 13.5142 17.1051 13.5474 17.0111C13.5805 16.9171 13.6321 16.8307 13.6991 16.7569L15.8925 14.2463L13.6999 11.7439C13.6323 11.6702 13.5801 11.5838 13.5463 11.4897C13.5126 11.3956 13.498 11.2957 13.5035 11.1959C13.5089 11.0961 13.5342 10.9984 13.5779 10.9085C13.6217 10.8186 13.683 10.7384 13.7581 10.6725C13.8333 10.6066 13.9209 10.5565 14.0158 10.5249C14.1107 10.4934 14.2109 10.4812 14.3105 10.4889C14.4102 10.4967 14.5073 10.5243 14.5962 10.5701C14.685 10.6159 14.7638 10.679 14.8279 10.7557L17.8853 14.2432L14.8286 17.7435Z" fill="#A13FB9"/>
+                                                <path d="M0.75 3V6.75H23.25V3H0.75ZM3 5.625C2.85166 5.625 2.70666 5.58101 2.58332 5.4986C2.45999 5.41619 2.36386 5.29906 2.30709 5.16201C2.25032 5.02497 2.23547 4.87417 2.26441 4.72868C2.29335 4.5832 2.36478 4.44956 2.46967 4.34467C2.57456 4.23978 2.7082 4.16835 2.85368 4.13941C2.99917 4.11047 3.14997 4.12532 3.28701 4.18209C3.42406 4.23886 3.54119 4.33499 3.6236 4.45832C3.70601 4.58166 3.75 4.72666 3.75 4.875C3.75 5.07391 3.67098 5.26468 3.53033 5.40533C3.38968 5.54598 3.19891 5.625 3 5.625ZM5.25 5.625C5.10166 5.625 4.95666 5.58101 4.83332 5.4986C4.70999 5.41619 4.61386 5.29906 4.55709 5.16201C4.50032 5.02497 4.48547 4.87417 4.51441 4.72868C4.54335 4.5832 4.61478 4.44956 4.71967 4.34467C4.82456 4.23978 4.9582 4.16835 5.10368 4.13941C5.24917 4.11047 5.39997 4.12532 5.53701 4.18209C5.67406 4.23886 5.79119 4.33499 5.8736 4.45832C5.95601 4.58166 6 4.72666 6 4.875C6 5.07391 5.92098 5.26468 5.78033 5.40533C5.63968 5.54598 5.44891 5.625 5.25 5.625ZM7.5 5.625C7.35166 5.625 7.20666 5.58101 7.08332 5.4986C6.95999 5.41619 6.86386 5.29906 6.80709 5.16201C6.75032 5.02497 6.73547 4.87417 6.76441 4.72868C6.79335 4.5832 6.86478 4.44956 6.96967 4.34467C7.07456 4.23978 7.2082 4.16835 7.35368 4.13941C7.49917 4.11047 7.64997 4.12532 7.78701 4.18209C7.92406 4.23886 8.04119 4.33499 8.1236 4.45832C8.20601 4.58166 8.25 4.72666 8.25 4.875C8.25 5.07391 8.17098 5.26468 8.03033 5.40533C7.88968 5.54598 7.69891 5.625 7.5 5.625Z" fill="#A13FB9"/>
+                                            </svg>
+                                        </div>
+                                        <div class="">
+                                            <p class="text-sm leading-[185.714%]">20 Courses</p>
+                                            <h5 class="leading-[166.667%] text-lg font-semibold">Development</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-4">
+                                        <div class="bg-[#EBEAFF] h-12 w-12 rounded-full inline-flex items-center justify-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M21 7.875V2.625C17.698 4.94934 13.7862 6.25325 9.75 6.375H6.75V13.875C6.75 16.1625 6.75 19.65 10.9875 21.3375H11.25C11.431 21.3448 11.6085 21.2863 11.7497 21.1729C11.8909 21.0595 11.9864 20.8989 12.0184 20.7206C12.0504 20.5423 12.0168 20.3585 11.9238 20.2031C11.8308 20.0476 11.6847 19.9311 11.5125 19.875C8.25 18.6 8.25 16.0875 8.25 13.875H9.75C13.8052 13.8857 17.7494 15.2005 21 17.625V12.375C21.5967 12.375 22.169 12.1379 22.591 11.716C23.0129 11.294 23.25 10.7217 23.25 10.125C23.25 9.52826 23.0129 8.95597 22.591 8.53401C22.169 8.11205 21.5967 7.875 21 7.875ZM0.75 8.625V11.625C0.75 12.2217 0.987053 12.794 1.40901 13.216C1.83097 13.6379 2.40326 13.875 3 13.875H5.25V6.375H3C2.40326 6.375 1.83097 6.61205 1.40901 7.03401C0.987053 7.45597 0.75 8.02826 0.75 8.625Z" fill="#5C50E4"/>
+                                            </svg>
+                                        </div>
+                                        <div class="">
+                                            <p class="text-sm leading-[185.714%]">30 Courses</p>
+                                            <h5 class="leading-[166.667%] text-lg font-semibold">Marketing</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- IMAGE -->
+                        <div class="bg-[url(https://i.postimg.cc/26S6vBBk/guy-lesson-1.png)] rounded-[20px] w-full h-[520px] lg:h-[685px] lg:w-[475px] bg-center bg-cover bg-no-repeat">
+
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 flex justify-end items-center">
+                        <div class="w-full lg:w-[470px] text-center lg:text-left">
+                            <div class="mb-[22px]">
+                                <h1 class="text-[58px] font-bold leading-[117.241%] tracking-[-1.16px]">
+                                    Learn without limits and spread knowledge.
+                                </h1>
+                            </div>
+                            <div class="mb-[38px]">
+                                <p class="text-lg leading-[166.667%]">
+                                    Build new skills for that “this is my year” feeling with courses, certificates, and degrees from world-class universities and companies.
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-7 mb-12 justify-center lg:justify-start">
+                                <button class="cursor-pointer inline-flex bg-primary text-center rounded-full py-[17px] px-[34px]">
+                                    <span class="text-white font-semibold leading-[30px] text-lg">See Courses</span>
+                                </button>
+                                <button class="inline-flex items-center justify-center cursor-pointer">
+                                    <span class="inline-flex w-10 h-10 items-center justify-center shadow-[0px_8px_16px_0px_rgba(0,0,0,0.07)] bg-white rounded-full mr-[14px]">
+                                        <svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M9.9861 5.99998L0.974093 11.1753L0.998162 0.783001L9.9861 5.99998Z" fill="#FFB900"/>
+                                        </svg>
+                                    </span>
+                                    <span class="text-lg leading-[30px] text-dark font-semibold">Watch Video</span>
+                                </button>
+                            </div> <!-- Buttons -->
+                            <div>
+                                <p class="text-lg leading-[166.667%] mb-2">Recent engagement</p>
+                                <div class="flex items-center gap-7 justify-center lg:justify-start">
+                                    <div class="flex gap-[14px] items-end">
+                                        <h4 class="uppercase text-[44px] font-bold leading-[122.727%]">50K</h4>
+                                        <p class="text-lg leading-[35px]">Students</p>
+                                    </div>
+                                    <div class="flex gap-[14px] items-end">
+                                        <h4 class="uppercase text-[44px] font-bold leading-[122.727%]">70+</h4>
+                                        <p class="text-lg leading-[35px]">Courses</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="lg:w-5/12"></div>
-          </div>
-        </div>
-      </div>
+        </section>
     </div>
 
-    <!-- FEATURES SECTION -->
-    <section class="py-25 font-montserrat tracking-[0.2px]">
-      <div class="container mx-auto px-8 xl:w-[1114px]">
-        <!-- FEATURE TEXT -->
-        <div class="py-[45px]">
-          <h2 class="mb-2.5 text-[40px] leading-[57px] font-bold text-[#252b42] uppercase">Why<br class="sm:hidden"> Choose Us</h2>
-          <p class="text-sm leading-[20px] font-medium text-[#737373]">
-            Problems trying to resolve the conflict between<br class="hidden sm:inline"/>
-            the two major realms of Classical physics: Newtonian mechanics
-          </p>
+    <!--COURSES -->
+    <section id="courses" class="py-20 lg:py-28 xl:py-[200px]">
+        <div class="container">
+            <div>
+                <div class="mb-[55px]">
+                    <div class="flex justify-between items-center">
+                        <div class="lg:max-w-[35%]">
+                            <h2 class="section-heading">Our popular courses</h2>
+                            <p>Build new skills with new trendy courses and shine for the next future career.</p>
+                        </div>
+                        <div class="flex gap-4">
+                            <button class="inline-flex w-10 h-10 border border-primary cursor-pointer items-center justify-center rounded-full">
+                                <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M7 1L1 7L7 13" stroke="#FFB900" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                            <button class="inline-flex w-10 h-10 border bg-primary cursor-pointer border-primary items-center justify-center rounded-full">
+                                <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1 1L7 7L1 13" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex -mx-[15px] flex-wrap gap-y-[30px]">
+                        <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
+                            <div class="border border-[#E2DFDA] hover:border-transparent hover:shadow-[0px_18px_36px_0px_rgba(0,0,0,0.05)] bg-white rounded-xl">
+                                <div class="h-[278px]">
+                                    <img class="w-full h-full object-cover rounded-t-xl" src="https://i.imghippo.com/files/odD2833ogs.png" alt="Course 1">
+                                </div>
+                                <div class="p-[22px] pt-4">
+                                    <div class="flex items-center justify-between mb-1.5">
+                                        <p class="text-lg font-semibold leading-[166.667%] text-dark">Basic web design</p>
+                                        <span class="inline-flex items-center gap-1.5 text-primary leading-[175%]">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                                                <path d="M9 0L11.0206 6.21885H17.5595L12.2694 10.0623L14.2901 16.2812L9 12.4377L3.70993 16.2812L5.73056 10.0623L0.440492 6.21885H6.97937L9 0Z" fill="#FEA31B"/>
+                                            </svg>
+                                            4.5
+                                        </span>
+                                    </div>
+                                    <div class="mb-3">
+                                        <p class="text-sm leading-[185.714%]">
+                                            Get the best course, gain knowledge and shine for your future career.
+                                        </p>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="leading-[166.667%] font-semibold text-lg">$120.75</h5>
+                                        <button class="cursor-pointer inline-flex items-center justify-center font-semibold text-sm leading-[185.714%] py-3 px-6 bg-dark hover:bg-primary text-white rounded-full">
+                                            <span>Book Now</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
+                            <div class="border border-[#E2DFDA] hover:border-transparent hover:shadow-[0px_18px_36px_0px_rgba(0,0,0,0.05)] bg-white rounded-xl">
+                                <div class="h-[278px]">
+                                    <img class="w-full h-full object-cover rounded-t-xl" src="https://i.imghippo.com/files/LQE8152FQ.png" alt="Course 2">
+                                </div>
+                                <div class="p-[22px] pt-4">
+                                    <div class="flex items-center justify-between mb-1.5">
+                                        <p class="text-lg font-semibold leading-[166.667%] text-dark">UI/UX design</p>
+                                        <span class="inline-flex items-center gap-1.5 text-primary leading-[175%]">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                                                <path d="M9 0L11.0206 6.21885H17.5595L12.2694 10.0623L14.2901 16.2812L9 12.4377L3.70993 16.2812L5.73056 10.0623L0.440492 6.21885H6.97937L9 0Z" fill="#FEA31B"/>
+                                            </svg>
+                                            4.5
+                                        </span>
+                                    </div>
+                                    <div class="mb-3">
+                                        <p class="text-sm leading-[185.714%]">
+                                            Get the best course, gain knowledge and shine for your future career.
+                                        </p>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="leading-[166.667%] font-semibold text-lg">$120.75</h5>
+                                        <button class="cursor-pointer inline-flex items-center justify-center font-semibold text-sm leading-[185.714%] py-3 px-6 bg-dark hover:bg-primary text-white rounded-full">
+                                            <span>Book Now</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
+                            <div class="border border-[#E2DFDA] hover:border-transparent hover:shadow-[0px_18px_36px_0px_rgba(0,0,0,0.05)] bg-white rounded-xl">
+                                <div class="h-[278px]">
+                                    <img class="w-full h-full object-cover rounded-t-xl" src="https://i.imghippo.com/files/bFmT8769wQc.png" alt="Course 3">
+                                </div>
+                                <div class="p-[22px] pt-4">
+                                    <div class="flex items-center justify-between mb-1.5">
+                                        <p class="text-lg font-semibold leading-[166.667%] text-dark">Web App design</p>
+                                        <span class="inline-flex items-center gap-1.5 text-primary leading-[175%]">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                                                <path d="M9 0L11.0206 6.21885H17.5595L12.2694 10.0623L14.2901 16.2812L9 12.4377L3.70993 16.2812L5.73056 10.0623L0.440492 6.21885H6.97937L9 0Z" fill="#FEA31B"/>
+                                            </svg>
+                                            4.5
+                                        </span>
+                                    </div>
+                                    <div class="mb-3">
+                                        <p class="text-sm leading-[185.714%]">
+                                            Get the best course, gain knowledge and shine for your future career.
+                                        </p>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="leading-[166.667%] font-semibold text-lg">$120.75</h5>
+                                        <button class="cursor-pointer inline-flex items-center justify-center font-semibold text-sm leading-[185.714%] py-3 px-6 bg-dark hover:bg-primary text-white rounded-full">
+                                            <span>Book Now</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <!-- FEATURE BOX -->
-        <div>
-          <div class="-mx-[15px] flex flex-wrap space-y-[30px]">
-            <!-- BOX 1 -->
-            <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
-              <div class="flex items-center rounded-[2px] border border-[#E2E2E2] bg-[#FAFAFA] p-5 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
-                <div class="mr-[15px] flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full bg-[#00A0C1]">
-                  <svg width="32" height="27" viewBox="0 0 32 27" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M28.3925 5.68369H25.0127V2.30395C25.0127 1.70637 24.7753 1.13327 24.3528 0.710718C23.9302 0.288167 23.3571 0.0507813 22.7596 0.0507812H9.24056C8.64299 0.0507813 8.06989 0.288167 7.64734 0.710718C7.22479 1.13327 6.9874 1.70637 6.9874 2.30395V5.68369H3.60765C2.71129 5.68369 1.85164 6.03977 1.21781 6.6736C0.583985 7.30742 0.227905 8.16708 0.227905 9.06344V24.8356C0.227905 25.4332 0.465291 26.0063 0.887842 26.4288C1.31039 26.8514 1.88349 27.0888 2.48107 27.0888H29.519C30.1166 27.0888 30.6897 26.8514 31.1123 26.4288C31.5348 26.0063 31.7722 25.4332 31.7722 24.8356V9.06344C31.7722 8.16708 31.4161 7.30742 30.7823 6.6736C30.1485 6.03977 29.2888 5.68369 28.3925 5.68369ZM9.24056 2.30395H22.7596V5.68369H9.24056V2.30395ZM29.519 24.8356H2.48107V14.6964H11.4937V20.3293H20.5064V14.6964H29.519V24.8356ZM13.7469 14.6964H18.2532V18.0761H13.7469V14.6964ZM2.48107 12.4432V9.06344C2.48107 8.76465 2.59976 8.4781 2.81104 8.26683C3.02231 8.05555 3.30886 7.93686 3.60765 7.93686H28.3925C28.6912 7.93686 28.9778 8.05555 29.1891 8.26683C29.4004 8.4781 29.519 8.76465 29.519 9.06344V12.4432H2.48107Z" fill="white" />
-                  </svg>
-                </div>
-                <h6 class="text-sm font-semibold text-[#737373]">Digital Marketing</h6>
-              </div>
-            </div>
-            <!-- BOX 2 -->
-            <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
-              <div class="flex items-center rounded-[2px] border border-[#E2E2E2] bg-[#FAFAFA] p-5 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
-                <div class="mr-[15px] flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full bg-[#00A0C1]">
-                  <svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M25.9875 5.40338V1.08C25.9875 0.482625 25.5049 0 24.9075 0H2.09252C1.49514 0 1.01252 0.482625 1.01252 1.08V5.40338C0.448896 5.43713 2.09113e-05 5.90625 2.09113e-05 6.48V10.9249C-0.00214045 11.7418 0.163268 12.5504 0.486021 13.3009C0.631146 13.6451 0.81002 13.9691 1.01252 14.2762V25.92C1.01252 26.514 1.49514 27 2.09252 27H24.9075C25.5049 27 25.9875 26.5174 25.9875 25.92V14.2762C26.1932 13.9683 26.3695 13.6418 26.514 13.3009C26.8346 12.5482 27 11.7484 27 10.9249V6.48C27 5.90625 26.5511 5.43713 25.9875 5.40338ZM3.44252 2.43H23.5575V5.4H3.44252V2.43ZM15.66 24.5734H11.34V21.06H15.66V24.5734ZM23.571 24.5734H17.82V19.98C17.82 19.3826 17.3374 18.9 16.74 18.9H10.26C9.66264 18.9 9.18001 19.3826 9.18001 19.98V24.5734H3.44252V16.3991C3.54039 16.4464 3.64164 16.4936 3.74627 16.5341C4.49889 16.8514 5.29877 17.01 6.12227 17.01C6.94577 17.01 7.74226 16.8514 8.49826 16.5341C8.96401 16.3384 9.40276 16.0886 9.80439 15.7882C9.81114 15.7849 9.81789 15.7849 9.82464 15.7882C10.2275 16.0899 10.6662 16.3404 11.1308 16.5341C11.8834 16.8514 12.6833 17.01 13.5068 17.01C14.3303 17.01 15.1268 16.8514 15.8828 16.5341C16.3485 16.3384 16.7873 16.0886 17.1889 15.7882C17.1956 15.7849 17.2024 15.7849 17.2091 15.7882C17.612 16.0899 18.0507 16.3404 18.5153 16.5341C19.2679 16.8514 20.0678 17.01 20.8913 17.01C21.7148 17.01 22.5113 16.8514 23.2673 16.5341C23.3685 16.4903 23.4698 16.4464 23.571 16.3991V24.5734ZM24.57 10.9249C24.57 12.9431 22.9163 14.58 20.8811 14.58C19.5041 14.58 18.3026 13.8341 17.6681 12.7271C17.5703 12.5584 17.3948 12.4537 17.199 12.4537H17.1788C16.9864 12.4537 16.8075 12.5584 16.7096 12.7271C16.3858 13.2918 15.9183 13.7607 15.3546 14.0862C14.7908 14.4116 14.1509 14.582 13.5 14.58C12.1264 14.58 10.9283 13.8375 10.2938 12.7339C10.1925 12.5617 10.0103 12.4537 9.81114 12.4537C9.61201 12.4537 9.42639 12.5617 9.32851 12.7339C9.00283 13.2964 8.5347 13.7632 7.97124 14.0873C7.40779 14.4114 6.7689 14.5813 6.11889 14.58C4.08377 14.58 2.43002 12.9431 2.43002 10.9249V7.84687C2.43002 7.83675 2.43677 7.83 2.44689 7.83H24.5531C24.5633 7.83 24.57 7.83675 24.57 7.84687V10.9249Z" fill="white" />
-                  </svg>
-                </div>
-                <h6 class="text-sm font-semibold text-[#737373]">Digital Marketing</h6>
-              </div>
-            </div>
-            <!-- BOX 3 -->
-            <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
-              <div class="flex items-center rounded-[2px] border border-[#E2E2E2] bg-[#FAFAFA] p-5 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
-                <div class="mr-[15px] flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full bg-[#00A0C1]">
-                  <svg width="32" height="26" viewBox="0 0 32 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M29.7119 0.00732422H2.28824C1.68232 0.00793229 1.1014 0.25012 0.672949 0.680736C0.244502 1.11135 0.0035347 1.69522 0.00292969 2.3042V22.9761C0.0035347 23.5851 0.244502 24.169 0.672949 24.5996C1.1014 25.0302 1.68232 25.2724 2.28824 25.273H29.7119C30.3177 25.2721 30.8985 25.0298 31.3269 24.5992C31.7553 24.1687 31.9963 23.585 31.9972 22.9761V2.3042C31.9966 1.69522 31.7557 1.11135 31.3272 0.680736C30.8988 0.25012 30.3178 0.00793229 29.7119 0.00732422ZM2.28824 2.3042H14.8574V22.9761H2.28824V2.3042ZM17.1427 22.9761V2.3042H29.7119L29.7142 22.9761H17.1427Z" fill="white" />
-                  </svg>
-                </div>
-                <h6 class="text-sm font-semibold text-[#737373]">Web Development</h6>
-              </div>
-            </div>
-            <!-- BOX 4 -->
-            <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
-              <div class="flex items-center rounded-[2px] border border-[#E2E2E2] bg-[#FAFAFA] p-5 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
-                <div class="mr-[15px] flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full bg-[#00A0C1]">
-                  <svg width="30" height="27" viewBox="0 0 30 27" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M14.9004 12.7044C17.5905 12.7044 19.6828 10.5697 19.6828 7.94993C19.6828 5.33011 17.4909 3.29248 14.8007 3.29248C12.1106 3.29248 10.0183 5.42715 10.0183 7.94993C10.0183 10.5697 12.2103 12.7044 14.9004 12.7044ZM14.8007 5.23309C14.9004 5.23309 14.9004 5.23309 14.8007 5.23309C16.3949 5.23309 17.6901 6.49448 17.6901 8.04696C17.6901 9.59945 16.3949 10.7638 14.8007 10.7638C13.2066 10.7638 12.011 9.50242 12.011 8.04696C12.011 6.49448 13.3062 5.23309 14.8007 5.23309Z" fill="white" />
-                    <path d="M29.6462 12.122C27.7531 10.4725 25.2623 9.59924 22.6718 9.69627H21.8747C21.6755 10.4725 21.3766 11.1517 20.978 11.7339C21.5758 11.6369 22.074 11.6369 22.6718 11.6369C24.5649 11.5398 26.4579 12.122 27.9524 13.1894V20.1755H29.9451V12.4131L29.6462 12.122Z" fill="white" />
-                    <path d="M20.3802 3.4859C20.8784 2.32154 22.2733 1.73936 23.5685 2.22451C24.7641 2.70966 25.3619 4.06808 24.8638 5.32948C24.4652 6.20275 23.5685 6.78493 22.6718 6.78493C22.4725 6.78493 22.1736 6.78493 21.9744 6.6879C22.074 7.17305 22.074 7.6582 22.074 8.04632V8.6285C22.2733 8.6285 22.4725 8.72553 22.6718 8.72553C25.1627 8.72553 27.1554 6.78493 27.1554 4.4562C27.1554 2.03045 25.1627 0.0898438 22.7714 0.0898438C21.1773 0.0898438 19.7824 0.866085 18.9854 2.22451C19.4835 2.5156 19.9817 2.90372 20.3802 3.4859Z" fill="white" />
-                    <path d="M9.022 11.8306C8.62346 11.2484 8.32456 10.5692 8.12529 9.79296H7.32822C4.73773 9.69593 2.24688 10.5692 0.353834 12.1217L0.0549316 12.4128V20.1752H2.04761V13.189C3.64176 12.1217 5.43517 11.5395 7.32822 11.6365C7.92602 11.6365 8.52383 11.7336 9.022 11.8306Z" fill="white" />
-                    <path d="M7.32814 8.62915C7.52741 8.62915 7.72668 8.62915 7.92594 8.53212V7.94994C7.92594 7.46479 7.92594 6.97963 8.02558 6.59151C7.82631 6.68854 7.52741 6.68854 7.32814 6.68854C6.0329 6.68854 4.93692 5.62121 4.93692 4.35982C4.93692 3.09843 6.0329 2.03109 7.32814 2.03109C8.32448 2.03109 9.22119 2.61327 9.61972 3.48655C10.0183 3.0014 10.6161 2.51624 11.1142 2.12812C9.81899 0.0904882 7.12887 -0.588723 5.03656 0.67267C2.94424 1.93406 2.2468 4.55388 3.54205 6.59151C4.33912 7.85291 5.734 8.62915 7.32814 8.62915Z" fill="white" />
-                    <path d="M23.0704 17.9435L22.8711 17.6524C20.8784 15.5177 18.0887 14.2563 15.0997 14.3534C12.1106 14.2563 9.22125 15.5177 7.22856 17.6524L7.0293 17.9435V25.3178C7.0293 26.1911 7.72674 26.9673 8.72308 26.9673H21.4762C22.3729 26.9673 23.17 26.1911 23.17 25.3178V17.9435H23.0704ZM21.0777 25.0267H9.02198V18.6227C10.6161 17.0702 12.8081 16.294 15.0997 16.294C17.2916 16.1969 19.4836 17.0702 21.0777 18.6227V25.0267Z" fill="white" />
-                  </svg>
-                </div>
-                <h6 class="text-sm font-semibold text-[#737373]">National top 50 firms</h6>
-              </div>
-            </div>
-            <!-- BOX 5 -->
-            <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
-              <div class="flex items-center rounded-[2px] border border-[#E2E2E2] bg-[#FAFAFA] p-5 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
-                <div class="mr-[15px] flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full bg-[#00A0C1]">
-                  <svg width="32" height="18" viewBox="0 0 32 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M28.7669 8.18829C28.3832 8.19108 28.0032 8.26429 27.645 8.40441L23.8181 5.21461C23.9123 4.86687 23.9793 4.50612 23.9793 4.12588C23.9793 1.87368 22.2015 0.0634766 19.9897 0.0634766C17.7778 0.0634766 16.0001 1.87368 16.0001 4.12588C16.0001 4.76937 16.1596 5.36898 16.4182 5.90847L11.7758 11.4951C11.59 11.4597 11.4015 11.4406 11.2125 11.4382C10.9268 11.4382 10.6571 11.487 10.3954 11.5585L6.30523 7.39368C6.37705 7.12881 6.42492 6.8542 6.42492 6.56333C6.42492 4.76287 5.00142 3.3134 3.23321 3.3134C1.46501 3.3134 0.0415039 4.76287 0.0415039 6.56333C0.0415039 8.36379 1.46501 9.81325 3.23321 9.81325C3.51887 9.81325 3.78857 9.7645 4.05029 9.693L8.14047 13.8578C8.06376 14.1278 8.02349 14.4071 8.02078 14.6881C8.02078 16.4886 9.44428 17.9381 11.2125 17.9381C12.9807 17.9381 14.4042 16.4886 14.4042 14.6881C14.4042 14.303 14.3276 13.9407 14.2079 13.5978L18.8566 8.00467C19.2189 8.11192 19.5939 8.18829 19.9897 8.18829C20.6195 8.18474 21.2394 8.0282 21.7978 7.73167L25.6263 10.9215C25.5962 11.0921 25.5791 11.2649 25.5752 11.4382C25.5752 13.2387 26.9987 14.6881 28.7669 14.6881C30.5351 14.6881 31.9586 13.2387 31.9586 11.4382C31.9586 9.63776 30.5351 8.18829 28.7669 8.18829Z" fill="white" />
-                  </svg>
-                </div>
-                <h6 class="text-sm font-semibold text-[#737373]">National top 50 firms</h6>
-              </div>
-            </div>
-            <!-- BOX 6 -->
-            <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
-              <div class="flex items-center rounded-[2px] border border-[#E2E2E2] bg-[#FAFAFA] p-5 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
-                <div class="mr-[15px] flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full bg-[#00A0C1]">
-                  <svg width="19" height="26" viewBox="0 0 19 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M4.80503 18.4128C4.37505 17.9715 4.59919 18.0959 3.56211 17.811C3.09156 17.6815 2.67792 17.4327 2.30385 17.1346L0.0589845 22.7835C-0.158229 23.3304 0.2475 23.9246 0.822448 23.9022L3.42951 23.8001L5.22263 25.7441C5.61846 26.1726 6.31315 26.0391 6.53037 25.4922L9.10576 19.0115C8.5694 19.3182 7.97417 19.498 7.35865 19.498C6.3938 19.498 5.48734 19.1125 4.80503 18.4128ZM18.9402 22.7835L16.6954 17.1346C16.3213 17.4332 15.9077 17.6815 15.4371 17.811C14.3946 18.0974 14.6232 17.9725 14.1942 18.4128C13.5119 19.1125 12.6049 19.498 11.6401 19.498C11.0246 19.498 10.4293 19.3177 9.89297 19.0115L12.4684 25.4922C12.6856 26.0391 13.3808 26.1726 13.7761 25.7441L15.5697 23.8001L18.1768 23.9022C18.7517 23.9246 19.1575 23.3299 18.9402 22.7835ZM13.0126 17.2636C13.7687 16.4739 13.8553 16.542 14.9319 16.2409C15.6192 16.0484 16.1565 15.4873 16.3406 14.7692C16.7107 13.327 16.6147 13.5012 17.6246 12.446C18.1278 11.9204 18.3242 11.1541 18.1402 10.4361C17.7706 8.99488 17.7701 9.19597 18.1402 7.75328C18.3242 7.03523 18.1278 6.26894 17.6246 5.74336C16.6147 4.68812 16.7107 4.86179 16.3406 3.42012C16.1565 2.70207 15.6192 2.14094 14.9319 1.94848C13.5525 1.56203 13.7187 1.66308 12.7078 0.607343C12.2046 0.0817571 11.4709 -0.123907 10.7836 0.068554C9.40461 0.454491 9.59708 0.454999 8.21563 0.068554C7.52836 -0.123907 6.79458 0.0812493 6.29138 0.607343C5.28151 1.66258 5.44776 1.56203 4.06779 1.94848C3.38052 2.14094 2.84318 2.70207 2.65912 3.42012C2.28951 4.86179 2.385 4.68812 1.37513 5.74336C0.871927 6.26894 0.675 7.03523 0.859558 7.75328C1.22917 9.19343 1.22966 8.99234 0.859558 10.4355C0.675495 11.1536 0.871927 11.9199 1.37513 12.446C2.385 13.5012 2.28901 13.327 2.65912 14.7692C2.84318 15.4873 3.38052 16.0484 4.06779 16.2409C5.17513 16.5506 5.25776 16.5019 5.98659 17.2636C6.6412 17.9476 7.66096 18.07 8.44768 17.5591C8.76228 17.3542 9.12722 17.2453 9.49986 17.2453C9.8725 17.2453 10.2374 17.3542 10.552 17.5591C11.3383 18.07 12.358 17.9476 13.0126 17.2636ZM4.83175 8.93343C4.83175 6.24051 6.92175 4.05742 9.49961 4.05742C12.0775 4.05742 14.1675 6.24051 14.1675 8.93343C14.1675 11.6264 12.0775 13.8094 9.49961 13.8094C6.92175 13.8094 4.83175 11.6264 4.83175 8.93343Z" fill="white" />
-                  </svg>
-                </div>
-                <h6 class="text-sm font-semibold text-[#737373]">National top 50 firms</h6>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
 
-    <!-- ABOUT SECTION -->
-    <section class="bg-[#FAFAFA] py-25 font-montserrat">
-      <div class="container mx-auto px-8 xl:w-[1114px]">
-        <!-- ABOUT TEXT -->
-        <div>
-          <div class="mx-auto mb-[100px] max-w-lg text-center">
-            <h2 class="mb-2.5 md:mb-[15px] text-[40px] leading-[57px] font-bold tracking-[0.2px] text-[#252b42]">We are providing best business service.</h2>
-            <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">Problems trying to resolve the conflict between the two major realms of Classical physics: Newtonian mechanics</p>
-          </div>
-        </div>
-        <!-- ABOUT MEDIA -->
-        <div>
-          <div class="flex flex-col lg:flex-row space-y-[52px] lg:space-y-0">
-            <div class="relative h-[442px] w-full lg:w-[600px] shrink-0 border border-[#DEDEDE] bg-[url(https://i.postimg.cc/ncq6RKQw/cover.jpg)] bg-cover bg-center bg-no-repeat">
-              <div class="absolute inset-0 h-full w-full bg-gradient-to-b from-transparent via-[rgba(0,0,0,0)_15%] to-[rgba(56,56,56,0.84)]"></div>
-              <a class="absolute top-1/2 left-1/2 -translate-1/2 transform rounded-full bg-[#00A0C1] px-[36.8px] py-[34.8px]" href="#">
-                <svg width="25" height="30" viewBox="0 0 25 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M0.300049 0.799805L24.3 15.1998L0.300049 29.5998V0.799805Z" fill="white" />
-                </svg>
-              </a>
-            </div>
-            <div class="flex flex-col lg:items-end space-y-[30px] lg:pl-[120px]">
-              <div class="space-y-2.5 py-5">
-                <h2 class="mb-2.5 text-[40px] leading-[57px] font-bold text-[#252b42]">Most trusted in our field</h2>
-                <p class="text-sm leading-[20px] font-medium text-[#737373]">Most calendars are designed for teams. Slate is designed for freelancers who want a simple way to plan their schedule.</p>
-              </div>
-
-              <div class="flex space-x-5">
-                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path fill-rule="evenodd" clip-rule="evenodd" d="M17.2367 7.77151C16.7729 8.09308 16.2497 8.31905 15.6976 8.43623C15.1456 8.55342 14.5757 8.55949 14.0212 8.45407C13.4668 8.34865 12.9389 8.13385 12.4684 7.82223C11.9979 7.5106 11.5941 7.10838 11.2807 6.63904C10.9673 6.1697 10.7505 5.64263 10.643 5.08861C10.5354 4.53458 10.5393 3.96468 10.6544 3.41218C10.7695 2.85967 10.9935 2.33562 11.3133 1.8706C11.6331 1.40559 12.0423 1.00893 12.517 0.703761C13.4544 0.0846608 14.5986 -0.138187 15.6998 0.0839308C16.8009 0.306048 17.7693 0.955065 18.3933 1.88911C19.0173 2.82315 19.2462 3.96625 19.0298 5.06853C18.8135 6.17081 18.1696 7.14262 17.2388 7.77151H17.2367ZM16.0573 2.47176C15.8259 2.30528 15.5633 2.18706 15.2853 2.12415C15.0072 2.06124 14.7193 2.05493 14.4388 2.10558C14.1583 2.15622 13.8908 2.26281 13.6523 2.41897C13.4138 2.57514 13.2091 2.7777 13.0505 3.0146C12.8919 3.25149 12.7826 3.51788 12.7291 3.79789C12.6756 4.07791 12.679 4.36583 12.739 4.64451C12.7991 4.92319 12.9146 5.18694 13.0788 5.42004C13.2429 5.65315 13.4522 5.85086 13.6943 6.00139C14.162 6.28552 14.7214 6.37824 15.2558 6.26023C15.7902 6.14222 16.2585 5.82258 16.563 5.36789C16.8676 4.9132 16.985 4.35852 16.8908 3.81941C16.7966 3.2803 16.498 2.79833 16.0573 2.47389V2.47176ZM21.6036 2.53551C22.2164 2.12326 22.9539 1.93762 23.6889 2.01054C24.4239 2.08346 25.1105 2.41038 25.6304 2.93501C26.0009 3.30848 26.2741 3.76715 26.426 4.27079C26.578 4.77443 26.604 5.30766 26.5018 5.82371C26.3997 6.33975 26.1724 6.82284 25.8401 7.23061C25.5077 7.63838 25.0804 7.95837 24.5956 8.16251C24.0133 8.40598 23.3715 8.47011 22.7526 8.34669C22.1336 8.22328 21.5656 7.91794 21.1212 7.46976C20.7872 7.13405 20.5315 6.72865 20.3725 6.28259C20.2135 5.83653 20.155 5.36083 20.2013 4.88954C20.2476 4.41825 20.3975 3.96302 20.6403 3.55643C20.8831 3.14984 21.2127 2.80194 21.6057 2.53764L21.6036 2.53551ZM22.6236 5.95676C22.8231 6.15543 23.0933 6.2667 23.3749 6.2661C23.5143 6.2658 23.6523 6.23805 23.7809 6.18443C23.9096 6.13081 24.0265 6.05236 24.1249 5.95357C24.2232 5.85479 24.3012 5.73759 24.3543 5.60868C24.4073 5.47977 24.4345 5.34167 24.4342 5.20226C24.4339 5.06285 24.4062 4.92486 24.3525 4.79618C24.2989 4.66749 24.2205 4.55063 24.1217 4.45226C23.9238 4.25328 23.6564 4.13899 23.3758 4.13351C23.2357 4.13323 23.0968 4.16073 22.9674 4.21442C22.8379 4.26811 22.7204 4.34694 22.6216 4.44633C22.5228 4.54573 22.4447 4.66372 22.3918 4.7935C22.3388 4.92327 22.3122 5.06224 22.3133 5.20239C22.314 5.48539 22.4253 5.7569 22.6236 5.95889V5.95676ZM4.65455 24.3975H8.5008V26.5331H4.65455C3.98123 26.5271 3.3378 26.2542 2.8653 25.7745C2.39099 25.293 2.12533 24.6441 2.1258 23.9683V20.122C1.8397 20.1124 1.5585 20.045 1.29919 19.9237C1.03988 19.8025 0.807827 19.6299 0.61705 19.4165C0.414334 19.2112 0.255241 18.967 0.149338 18.6985C0.0434344 18.4301 -0.00709083 18.1431 0.000800442 17.8546V13.2179C0.00717544 12.2149 0.40455 11.2565 1.1058 10.5446C1.80493 9.84126 2.75055 9.43964 3.7408 9.43326H7.6508C7.1234 10.0614 6.72612 10.788 6.48205 11.571H3.7408C3.30951 11.5834 2.89915 11.7597 2.5933 12.064C2.29287 12.3729 2.1251 12.787 2.1258 13.2179V17.9609H4.2508V23.9661C4.24587 24.024 4.25275 24.0823 4.27101 24.1375C4.28928 24.1926 4.31855 24.2435 4.35705 24.287C4.44247 24.353 4.54664 24.3902 4.65455 24.3933V24.3975ZM20.167 10.5468C19.8193 10.1957 19.4057 9.91675 18.9498 9.72602C18.494 9.53529 18.0049 9.43653 17.5108 9.43539H12.2408C11.2502 9.44331 10.3029 9.84284 9.6058 10.5468C8.90455 11.2586 8.50718 12.217 8.5008 13.22V19.9733C8.4978 20.5531 8.71853 21.1118 9.11705 21.533C9.30806 21.7462 9.54016 21.9185 9.79943 22.0397C10.0587 22.161 10.3398 22.2286 10.6258 22.2385V27.1749C10.6238 27.5118 10.6885 27.8458 10.8161 28.1576C10.9438 28.4695 11.1319 28.7529 11.3696 28.9918C11.7521 29.3488 12.2344 29.5804 12.7508 29.6548H17.0008C17.5985 29.5763 18.1461 29.2797 18.5384 28.8219C18.9306 28.3642 19.1398 27.7776 19.1258 27.1749V22.2364C19.4119 22.2268 19.6931 22.1594 19.9524 22.0381C20.2117 21.9169 20.4438 21.7443 20.6346 21.5309C20.8371 21.3259 20.9961 21.082 21.102 20.814C21.2079 20.5459 21.2585 20.2592 21.2508 19.9711V13.2179C21.2523 12.2195 20.8633 11.2601 20.167 10.5446V10.5468ZM19.1258 20.0774H17.0008V27.1749C16.9987 27.2869 16.953 27.3937 16.8733 27.4724C16.837 27.5153 16.7913 27.5492 16.7396 27.5713C16.688 27.5935 16.6319 27.6032 16.5758 27.5999H13.1546C13.0435 27.5947 12.9384 27.5483 12.8598 27.4697C12.7812 27.3911 12.7347 27.2859 12.7296 27.1749V20.0774H10.6258V13.2179C10.6258 12.7865 10.7937 12.3721 11.0933 12.064C11.3992 11.7597 11.8095 11.5834 12.2408 11.571H17.5108C17.8327 11.5767 18.146 11.6762 18.4121 11.8574C18.6782 12.0386 18.8857 12.2936 19.0089 12.591C19.0898 12.7899 19.1296 13.0032 19.1258 13.2179V20.0774ZM25.0971 26.531H21.2508V24.3954H25.0758C25.1837 24.3924 25.2879 24.3552 25.3733 24.2891C25.4161 24.2473 25.4496 24.1969 25.4715 24.1413C25.4935 24.0856 25.5035 24.0259 25.5008 23.9661V17.9609H27.6258V13.2179C27.6265 12.787 27.4587 12.3729 27.1583 12.064C26.8524 11.7597 26.4421 11.5834 26.0108 11.571H23.2696C23.0256 10.788 22.6283 10.0613 22.1008 9.43326H26.0108C27.0012 9.44234 27.9481 9.84169 28.6458 10.5446C29.347 11.2565 29.7444 12.2149 29.7508 13.2179V17.8546C29.7508 18.4348 29.5319 18.9915 29.1367 19.4123C28.7414 19.8351 28.2017 20.088 27.6258 20.1199V23.9661C27.6258 24.644 27.3602 25.2921 26.8863 25.7724C26.4138 26.2521 25.7704 26.5249 25.0971 26.531ZM6.3758 1.99576C5.74346 1.99503 5.12531 2.18314 4.60057 2.536C4.07583 2.88885 3.66842 3.39037 3.43055 3.97626C3.19049 4.56195 3.12817 5.20536 3.25136 5.82623C3.37456 6.4471 3.67781 7.01797 4.1233 7.46764C4.56863 7.91678 5.13774 8.22298 5.75793 8.34712C6.37812 8.47126 7.02124 8.4077 7.60514 8.16456C8.18903 7.92142 8.68719 7.50975 9.03598 6.98212C9.38478 6.45449 9.56837 5.83486 9.5633 5.20239C9.5633 4.35239 9.22755 3.53639 8.6283 2.93501C8.33323 2.63779 7.98233 2.40181 7.59577 2.24063C7.20921 2.07944 6.79462 1.99622 6.3758 1.99576ZM6.3758 6.27126C6.23565 6.27155 6.09684 6.24405 5.96739 6.19035C5.83793 6.13666 5.72041 6.05784 5.6216 5.95844C5.5228 5.85905 5.44468 5.74105 5.39176 5.61128C5.33885 5.48151 5.31218 5.34253 5.3133 5.20239C5.31385 4.92017 5.42577 4.64959 5.62473 4.44944C5.82368 4.24928 6.0936 4.13575 6.3758 4.13351C6.65714 4.13847 6.92548 4.25287 7.12386 4.45244C7.32223 4.652 7.43503 4.92102 7.4383 5.20239C7.43775 5.4846 7.32583 5.75519 7.12688 5.95534C6.92792 6.15549 6.658 6.26902 6.3758 6.27126Z" fill="#00A0C1" />
-                </svg>
-                <div>
-                  <h5 class="leading-[24px] font-bold tracking-[0.1px]">the quick fox jumps over the lazy dog</h5>
-                  <p class="text-sm leading-[24px] font-semibold text-[#737373]">Things on a very small scale ...</p>
+    <!-- TESTIMONIAL -->
+    <section id="testimonial" class="py-24 bg-[#2E2100]">
+        <div class="container">
+            <div class="flex flex-col-reverse md:flex-row gap-6 md:gap-0">
+                <div class="w-full md:w-4/12 flex flex-col items-center md:items-start">
+                    <div class="w-[72px] h-[72px] rounded-full mb-[18px]">
+                        <img class="w-full object-cover h-full rounded-full" src="https://i.imghippo.com/files/QFN2253EY.png" alt="">
+                    </div>
+                    <h5 class="text-2xl leading-[141.667%] font-bold text-[#F7F7F7!important] mb-1">Peter Moor</h5>
+                    <p class="text-[#bfbcb2] text-sm leading-[185.714%] mb-7">Student of Web Design</p>
+                    <!-- DOTS -->
+                    <div class="flex items-center space-x-1.5 justify-center">
+                        <button class="cursor-pointer inline-flex h-1.5 w-1.5 bg-[#5F5B53] rounded-full"></button>
+                        <button class="cursor-pointer inline-flex h-1.5 w-1.5 bg-primary rounded-full"></button>
+                        <button class="cursor-pointer inline-flex h-1.5 w-1.5 bg-[#5F5B53] rounded-full"></button>
+                    </div>
                 </div>
-              </div>
-
-              <div class="flex space-x-5">
-                <svg width="32" height="26" viewBox="0 0 32 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M29.8154 7.36456L27.8167 10.3708C28.7806 12.2933 29.2525 14.4249 29.1901 16.5746C29.1277 18.7243 28.5329 20.825 27.4592 22.6883H4.93666C3.54106 20.2672 2.96277 17.4609 3.28751 14.6853C3.61226 11.9097 4.82276 9.31265 6.73956 7.27913C8.65636 5.2456 11.1774 3.88388 13.929 3.39581C16.6806 2.90775 19.5162 3.31934 22.0154 4.56956L25.0217 2.57081C21.9609 0.608159 18.3304 -0.27131 14.7109 0.0730789C11.0913 0.417467 7.69176 1.96582 5.05609 4.47045C2.42042 6.97509 0.700874 10.2913 0.172515 13.8886C-0.355844 17.486 0.337506 21.1566 2.14166 24.3133C2.42524 24.8045 2.83243 25.2129 3.32276 25.498C3.81309 25.7831 4.36949 25.9349 4.93666 25.9383H27.4429C28.0156 25.9406 28.5787 25.7915 29.0752 25.5061C29.5718 25.2208 29.9841 24.8093 30.2704 24.3133C31.7676 21.7197 32.519 18.7627 32.4416 15.769C32.3642 12.7752 31.461 9.86108 29.8317 7.34831L29.8154 7.36456ZM13.9067 18.4796C14.2085 18.7817 14.5669 19.0214 14.9615 19.185C15.356 19.3486 15.7789 19.4327 16.206 19.4327C16.6331 19.4327 17.056 19.3486 17.4506 19.185C17.8451 19.0214 18.2036 18.7817 18.5054 18.4796L27.7029 4.68331L13.9067 13.8808C13.6045 14.1826 13.3648 14.5411 13.2012 14.9356C13.0377 15.3302 12.9535 15.7531 12.9535 16.1802C12.9535 16.6073 13.0377 17.0302 13.2012 17.4247C13.3648 17.8193 13.6045 18.1777 13.9067 18.4796Z" fill="#00A0C1" />
-                </svg>
-                <div>
-                  <h5 class="leading-[24px] font-bold tracking-[0.1px]">the quick fox jumps over the lazy dog</h5>
-                  <p class="text-sm leading-[24px] font-semibold text-[#737373]">Things on a very small scale ...</p>
+                <div class="w-full md:w-8/12">
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28" viewBox="0 0 30 28" fill="none">
+                            <path d="M12.9168 1.23505V6.26199C12.9168 6.94407 12.3663 7.49652 11.6875 7.49652C9.26544 7.49652 7.94779 9.99114 7.76491 14.9155H11.6875C12.3662 14.9155 12.9168 15.4688 12.9168 16.1501V26.7647C12.9168 27.4465 12.3663 27.999 11.6875 27.999H1.22938C0.550795 27.999 1.90735e-06 27.4459 1.90735e-06 26.7647V16.15C1.90735e-06 13.7896 0.237282 11.6235 0.703081 9.71055C1.1816 7.74949 1.91613 6.035 2.8858 4.61422C3.88306 3.15417 5.13161 2.00845 6.59457 1.21054C8.06863 0.407543 9.78211 0 11.688 0C12.3662 0.000516891 12.9168 0.553486 12.9168 1.23505ZM28.771 7.49696C29.4496 7.49696 30 6.94407 30 6.26294V1.23497C30 0.553488 29.4496 0.000951767 28.771 0.000951767C26.866 0.000951767 25.1517 0.408579 23.6785 1.21149C22.2148 2.00931 20.9664 3.15408 19.9693 4.61517C18.999 6.03595 18.2645 7.75052 17.786 9.71254C17.32 11.6255 17.0832 13.7917 17.0832 16.151V26.7657C17.0832 27.4476 17.6341 28 18.3125 28H28.771C29.4496 28 30 27.447 30 26.7657V16.151C30 15.4693 29.4496 14.9165 28.771 14.9165H24.9035C25.0841 9.99165 26.3828 7.49696 28.771 7.49696Z" fill="#634700"/>
+                        </svg>
+                    </span>
+                    <p class="text-[26px] leading-[153.846%] text-white italic pl-[30px]">
+                        Not only does my resume look impressive—filled with the names and logos of world-class institutions—but these certificates also bring me closer to my career goals by validating the skills I've learned." 
+                    </p>
                 </div>
-              </div>
             </div>
-          </div>
         </div>
-      </div>
     </section>
 
-    <!-- TESTIMONIAL SECTION -->
-    <section class="overflow-hidden bg-[#16697A] py-[80px] font-montserrat">
-      <div class="container mx-auto px-8 xl:w-[1114px]">
-        <!-- TESTIMONIALS TEXT -->
-        <div>
-          <div class="mx-auto mb-[50px] max-w-lg text-center">
-            <h2 class="mb-[15px] text-[40px] leading-[57px] font-bold tracking-[0.2px] text-white">What Clients Say</h2>
-            <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-white">
-              Problems trying to resolve the conflict between <br />
-              the two major realms of Classical physics: Newtonian mechanics
-            </p>
-          </div>
+    <!-- ABOUT -->
+    <section id="about" class="py-20 lg:py-28 xl:py-[200px]">
+        <div class="container">
+            <div>
+                <!-- TOP -->
+                <div class="mb-20 lg:mb-28 xl:mb-[200px]">
+                    <div class="flex flex-col md:flex-row gap-8 lg:gap-0 -mx-[14px] items-center">
+                        <div class="w-full md:w-1/2 px-[14px]">
+                            <div class="flex gap-[30px] h-[432px]">
+                                <div class="w-1/2 pt-[34px] h-full">
+                                    <div class="bg-[url(https://i.imghippo.com/files/Wvry8702ms.png)] bg-cover bg-center bg-no-repeat h-full rounded-2xl"></div> <!-- BG -->
+                                </div>
+                                <div class="w-1/2 pb-[34px] h-full">
+                                    <div class="bg-[url(https://i.imghippo.com/files/uVS4929ilA.png)] bg-cover bg-center bg-no-repeat h-full rounded-2xl"></div> <!-- BG -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 px-[14px] flex justify-end">
+                            <div class="md:w-[470px]">
+                                <h2 class="section-heading">
+                                    Learner outcomes through our awesome platform
+                                </h2>
+                                <p class="leading-[175%] mb-4">87% of people learning for professional development report career benefits like getting a promotion, a raise, or starting a new career.</p>
+                                <p class="leading-[175%] mb-8">Lesson Impact Report (2022)</p>
+                                <button class="cursor-pointer inline-flex py-[11px] px-[37px] bg-primary hover:bg-dark text-white font-bold text-center rounded-full">
+                                    <span class="leading-[175%]">Sign Up</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BOTTOM -->
+                <div>
+                    <div class="flex flex-col md:flex-row-reverse gap-8 lg:gap-0 -mx-[14px] items-center">
+                        <div class="w-full md:w-1/2 px-[14px]">
+                            <div class="flex justify-end">
+                                <div class="w-full md:w-[470px] md:h-[440px]">
+                                    <img class="rounded-[20px] h-full object-cover" src="https://i.imghippo.com/files/uVS4929ilA.png" alt=""> <!-- BG -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 px-[14px] flex">
+                            <div class="w-full">
+                                <h2 class="section-heading">
+                                    Take the next step toward your personal and professional goals with Lesson.
+                                </h2>
+                                <p class="leading-[175%] mb-4">Take the next step toward. Join now to receive personalized  and more recommendations from the full Coursera catalog.</p>
+                                <button class="cursor-pointer inline-flex py-[11px] px-[37px] bg-primary hover:bg-dark text-white font-bold text-center rounded-full">
+                                    <span class="leading-[175%]">Join Now</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-
-      <!-- TESTIMONIALS SLIDER -->
-      <div class="testimonials-container container mx-auto max-w-[602px]">
-        <div class="testimonials-slider">
-          <!-- SLIDE 1 -->
-          <div class="slider px-15 lg:px-0 py-[15px] lg:py-0">
-            <div class="relative bg-white px-20 lg:px-[60px] py-7 lg:py-[30px]">
-              <div class="absolute top-[28px] -left-[28px] lg:-left-[64px] h-[96px] w-[96px]">
-                <img src="https://i.postimg.cc/G21S8Kr1/cover.png" alt="" />
-              </div>
-              <div class="space-y-[15px]">
-                <div>
-                  <h3 class="text-2xl leading-[34px] font-bold tracking-[0.1px] text-[#252B42]">Regina Miles</h3>
-                  <h6 class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Designer</h6>
-                </div>
-
-                <div class="flex space-x-1">
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344482" height="18.348145" viewBox="0 0 18.3445 18.3481" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.29 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.17 7.44 18.26 7.28 18.31 7.11C18.36 6.93 18.35 6.75 18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.38 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.97 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3ZM6.75 7.33C6.92 7.32 7.08 7.26 7.21 7.17C7.34 7.07 7.45 6.94 7.52 6.79L9.17 3.14L10.82 6.79C10.88 6.94 10.99 7.07 11.13 7.17C11.26 7.26 11.42 7.32 11.58 7.33L15.22 7.62L12.22 10.32C11.96 10.56 11.86 10.92 11.96 11.25L13.1 15.28L9.68 12.99C9.53 12.89 9.35 12.84 9.17 12.84C8.99 12.84 8.81 12.89 8.66 12.99L5.08 15.38L6.04 11.21C6.08 11.06 6.07 10.9 6.03 10.75C5.98 10.59 5.9 10.46 5.79 10.35L3 7.63L6.75 7.33Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                </div>
-
-                <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">This proved to be impossible using the traditional concepts of space and time. Einstein developed a new view of time first and then space. This proved to be impossible using the traditional concepts of space and time. Einstein developed a new view of time first and then space.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- SLIDE 2 -->
-          <div class="slider px-15 lg:px-0 py-[15px] lg:py-0">
-            <div class="relative bg-white px-20 lg:px-[60px] py-7 lg:py-[30px]">
-              <div class="absolute top-[28px] -left-[28px] lg:-left-[64px] h-[96px] w-[96px]">
-                <img src="https://i.postimg.cc/N0XzjV34/cover-1.png" alt="" />
-              </div>
-              <div class="space-y-[15px]">
-                <div>
-                  <h3 class="text-2xl leading-[34px] font-bold tracking-[0.1px] text-[#252B42]">Regina Miles</h3>
-                  <h6 class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Designer</h6>
-                </div>
-
-                <div class="flex space-x-1">
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344482" height="18.348145" viewBox="0 0 18.3445 18.3481" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.29 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.17 7.44 18.26 7.28 18.31 7.11C18.36 6.93 18.35 6.75 18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.38 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.97 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3ZM6.75 7.33C6.92 7.32 7.08 7.26 7.21 7.17C7.34 7.07 7.45 6.94 7.52 6.79L9.17 3.14L10.82 6.79C10.88 6.94 10.99 7.07 11.13 7.17C11.26 7.26 11.42 7.32 11.58 7.33L15.22 7.62L12.22 10.32C11.96 10.56 11.86 10.92 11.96 11.25L13.1 15.28L9.68 12.99C9.53 12.89 9.35 12.84 9.17 12.84C8.99 12.84 8.81 12.89 8.66 12.99L5.08 15.38L6.04 11.21C6.08 11.06 6.07 10.9 6.03 10.75C5.98 10.59 5.9 10.46 5.79 10.35L3 7.63L6.75 7.33Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                </div>
-
-                <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">This proved to be impossible using the traditional concepts of space and time. Einstein developed a new view of time first and then space. This proved to be impossible using the traditional concepts of space and time. Einstein developed a new view of time first and then space.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- SLIDE 3 -->
-          <div class="slider px-15 lg:px-0 py-[15px] lg:py-0">
-            <div class="relative bg-white px-20 lg:px-[60px] py-7 lg:py-[30px]">
-              <div class="absolute top-[28px] -left-[28px] lg:-left-[64px] h-[96px] w-[96px]">
-                <img src="https://i.postimg.cc/G21S8Kr1/cover.png" alt="" />
-              </div>
-              <div class="space-y-[15px]">
-                <div>
-                  <h3 class="text-2xl leading-[34px] font-bold tracking-[0.1px] text-[#252B42]">Regina Miles</h3>
-                  <h6 class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#737373]">Designer</h6>
-                </div>
-
-                <div class="flex space-x-1">
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344727" height="18.347168" viewBox="0 0 18.3447 18.3472" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.37 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.98 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.28 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.31 7.31 18.41 6.93 18.29 6.58Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                  <svg width="18.344482" height="18.348145" viewBox="0 0 18.3445 18.3481" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                    <path id="Vector" d="M4.14 11.3L2.77 17.22C2.73 17.4 2.74 17.58 2.81 17.76C2.87 17.93 2.99 18.08 3.14 18.18C3.29 18.29 3.47 18.34 3.66 18.34C3.84 18.34 4.02 18.29 4.17 18.19L9.17 14.86L14.16 18.19C14.32 18.29 14.5 18.34 14.69 18.34C14.88 18.34 15.06 18.27 15.21 18.16C15.36 18.05 15.48 17.9 15.54 17.72C15.6 17.54 15.6 17.35 15.55 17.17L13.88 11.3L18.04 7.56C18.17 7.44 18.26 7.28 18.31 7.11C18.36 6.93 18.35 6.75 18.29 6.58C18.23 6.41 18.13 6.26 17.99 6.15C17.84 6.04 17.67 5.98 17.5 5.96L12.27 5.55L10 0.54C9.93 0.38 9.81 0.24 9.67 0.14C9.52 0.05 9.34 0 9.17 0C8.99 0 8.82 0.05 8.67 0.14C8.52 0.24 8.4 0.38 8.33 0.54L6.07 5.55L0.84 5.96C0.66 5.97 0.5 6.04 0.36 6.15C0.22 6.25 0.11 6.4 0.05 6.56C-0.01 6.73 -0.02 6.91 0.02 7.08C0.06 7.25 0.15 7.41 0.27 7.53L4.14 11.3ZM6.75 7.33C6.92 7.32 7.08 7.26 7.21 7.17C7.34 7.07 7.45 6.94 7.52 6.79L9.17 3.14L10.82 6.79C10.88 6.94 10.99 7.07 11.13 7.17C11.26 7.26 11.42 7.32 11.58 7.33L15.22 7.62L12.22 10.32C11.96 10.56 11.86 10.92 11.96 11.25L13.1 15.28L9.68 12.99C9.53 12.89 9.35 12.84 9.17 12.84C8.99 12.84 8.81 12.89 8.66 12.99L5.08 15.38L6.04 11.21C6.08 11.06 6.07 10.9 6.03 10.75C5.98 10.59 5.9 10.46 5.79 10.35L3 7.63L6.75 7.33Z" fill="#F3CD03" fill-opacity="1.000000" fill-rule="nonzero" />
-                  </svg>
-                </div>
-
-                <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">This proved to be impossible using the traditional concepts of space and time. Einstein developed a new view of time first and then space. This proved to be impossible using the traditional concepts of space and time. Einstein developed a new view of time first and then space.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
 
-    <!-- TEAM SECTION -->
-    <section class="bg-[#FAFAFA] py-[80px] font-montserrat tracking-[0.2px]">
-      <div class="container mx-auto px-8 xl:w-[1114px]">
-        <!-- TEAM TEXT -->
-        <div>
-          <div class="mx-auto mb-[50px] max-w-lg text-center">
-            <h2 class="mb-2.5 text-[40px] leading-[57px] font-bold text-[#252b42]">Meet Our Team</h2>
-            <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">
-              Problems trying to resolve the conflict between <br class="hidden sm:inline"/>
-              the two major realms of Classical physics: Newtonian mechanics
-            </p>
-          </div>
+    <!-- BLOG -->
+    <section class="py-8 md:py-12 lg:py-24 bg-[#FFFCF4]">
+        <div class="container">
+            <div>
+                <!-- INTRO -->
+                <div class="md:w-[39%] text-center mx-auto mb-8 lg:mb-[55px]">
+                    <h2 class="section-heading">
+                        Our blog
+                    </h2>
+                    <p>
+                        Read our regular travel blog and know the latest update of tour and travel
+                    </p>
+                </div>
+                <!-- CARD -->
+                <div class="">
+                    <div class="flex -mx-[15px] flex-wrap gap-y-[30px] mb-[38px]">
+                        <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
+                            <div class="hover:shadow-[0px_18px_36px_0px_rgba(0,0,0,0.05)] bg-white rounded-2xl">
+                                <div class="h-[250px]">
+                                    <img class="w-full h-full object-cover rounded-t-xl" src="https://i.imghippo.com/files/Jif8611Db.png" alt="Blog 1">
+                                </div>
+                                <div class="p-5 pb-8">
+                                    <div>
+                                        <div class="flex items-center gap-1">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="6" height="6" viewBox="0 0 6 6" fill="none">
+                                                <circle cx="3" cy="3" r="3" fill="#FFB900"/>
+                                            </svg>
+                                            <span class="text-sm leading-[185.714%]">21 November 2021</span>
+                                        </div>
+                                        <div class="bg-[#E2DFDA] w-40 h-[1px] rounded-[0.5px] my-3"></div> <!-- Rectangle LINE-->
+                                        <div class="mb-3">
+                                            <h5 class="font-semibold leading-[175%]">How to become a pro web designer in 2022 and get remot job?</h5>
+                                        </div>
+                                        <div>
+                                            <button class="bg-dark cursor-pointer hover:bg-primary inline-flex py-3 px-[21px] text-sm font-semibold text-center text-white rounded-full">
+                                                <span class="leading-[185.714%]">Read More</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
+                            <div class="hover:shadow-[0px_18px_36px_0px_rgba(0,0,0,0.05)] bg-white rounded-2xl">
+                                <div class="h-[250px]">
+                                    <img class="w-full h-full object-cover rounded-t-2xl" src="https://i.imghippo.com/files/f4182MPc.png" alt="Blog 2">
+                                </div>
+                                <div class="p-5 pb-8">
+                                    <div>
+                                        <div class="flex items-center gap-1">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="6" height="6" viewBox="0 0 6 6" fill="none">
+                                                <circle cx="3" cy="3" r="3" fill="#FFB900"/>
+                                            </svg>
+                                            <span class="text-sm leading-[185.714%]">21 November 2021</span>
+                                        </div>
+                                        <div class="bg-[#E2DFDA] w-40 h-[1px] rounded-[0.5px] my-3"></div> <!-- Rectangle LINE-->
+                                        <div class="mb-3">
+                                            <h5 class="font-semibold leading-[175%]">How to become a pro web designer in 2022 and get remot job?</h5>
+                                        </div>
+                                        <div>
+                                            <button class="bg-dark cursor-pointer hover:bg-primary inline-flex py-3 px-[21px] text-sm font-semibold text-center text-white rounded-full">
+                                                <span class="leading-[185.714%]">Read More</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/3 px-[15px]">
+                            <div class="hover:shadow-[0px_18px_36px_0px_rgba(0,0,0,0.05)] bg-white rounded-2xl">
+                                <div class="h-[250px]">
+                                    <img class="w-full h-full object-cover rounded-t-2xl" src="https://i.imghippo.com/files/cIDi4602ms.png" alt="Blog 3">
+                                </div>
+                                <div class="p-5 pb-8">
+                                    <div>
+                                        <div class="flex items-center gap-1">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="6" height="6" viewBox="0 0 6 6" fill="none">
+                                                <circle cx="3" cy="3" r="3" fill="#FFB900"/>
+                                            </svg>
+                                            <span class="text-sm leading-[185.714%]">21 November 2021</span>
+                                        </div>
+                                        <div class="bg-[#E2DFDA] w-40 h-[1px] rounded-[0.5px] my-3"></div> <!-- Rectangle LINE-->
+                                        <div class="mb-3">
+                                            <h5 class="font-semibold leading-[175%]">How to become a pro web designer in 2022 and get remot job?</h5>
+                                        </div>
+                                        <div>
+                                            <button class="bg-dark cursor-pointer hover:bg-primary inline-flex py-3 px-[21px] text-sm font-semibold text-center text-white rounded-full">
+                                                <span class="leading-[185.714%]">Read More</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- DOTS -->
+                    <div class="flex items-center space-x-1.5 justify-center">
+                        <button class="cursor-pointer inline-flex h-1.5 w-1.5 bg-[#5F5B53] rounded-full"></button>
+                        <button class="cursor-pointer inline-flex h-1.5 w-1.5 bg-primary rounded-full"></button>
+                        <button class="cursor-pointer inline-flex h-1.5 w-1.5 bg-[#5F5B53] rounded-full"></button>
+                    </div>
+                </div>
+            </div>
         </div>
-        <!-- TEAM CARD BOX -->
-        <div class="-mx-[15px] flex flex-wrap space-y-[30px] lg:space-y-0">
-          <!-- CARD 1 -->
-          <div class="w-full md:w-1/2 lg:w-1/4 px-[15px]">
-            <div class="flex flex-col items-center space-y-[5px] bg-white px-10 py-[30px] text-center">
-              <div class="h-[128px] w-[128px] rounded-full">
-                <img src="https://i.postimg.cc/J0mPfTjF/cover-2.png" alt="" class="block w-full object-cover" />
-              </div>
-              <h6 class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#ffa62b]">Consultant</h6>
-              <h5 class="leading-[24px] font-bold tracking-[0.1px] text-[#252b42]">Rodney Stratton</h5>
-              <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">the quick fox jumps<br>over the lazy dog</p>
-            </div>
-          </div>
-          <!-- CARD 2 -->
-          <div class="w-full md:w-1/2 lg:w-1/4 px-[15px]">
-            <div class="flex flex-col items-center space-y-[5px] bg-white px-10 py-[30px] text-center">
-              <div class="h-[128px] w-[128px] rounded-full">
-                <img src="https://i.postimg.cc/yd0Lrq39/cover-3.png" alt="" class="block w-full object-cover" />
-              </div>
-              <h6 class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#ffa62b]">CO Founder</h6>
-              <h5 class="leading-[24px] font-bold tracking-[0.1px] text-[#252b42]">Avie Beaton</h5>
-              <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">the quick fox jumps<br>over the lazy dog</p>
-            </div>
-          </div>
-          <!-- CARD 3 -->
-          <div class="w-full md:w-1/2 lg:w-1/4 px-[15px]">
-            <div class="flex flex-col items-center space-y-[5px] bg-white px-10 py-[30px] text-center">
-              <div class="h-[128px] w-[128px] rounded-full">
-                <img src="https://i.postimg.cc/N03N4GFB/cover-4.png" alt="" class="block w-full object-cover" />
-              </div>
-              <h6 class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#ffa62b]">CEO</h6>
-              <h5 class="leading-[24px] font-bold tracking-[0.1px] text-[#252b42]">Ashley Fletcher</h5>
-              <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">the quick fox jumps<br>over the lazy dog</p>
-            </div>
-          </div>
-          <!-- CARD 4 -->
-          <div class="w-full md:w-1/2 lg:w-1/4 px-[15px]">
-            <div class="flex flex-col items-center space-y-[5px] bg-white px-10 py-[30px] text-center">
-              <div class="h-[128px] w-[128px] rounded-full">
-                <img src="https://i.postimg.cc/g0XS8LYg/cover-5.png" alt="" class="block w-full object-cover" />
-              </div>
-              <h6 class="text-sm leading-[24px] font-semibold tracking-[0.2px] text-[#ffa62b]">Consultant</h6>
-              <h5 class="leading-[24px] font-bold tracking-[0.1px] text-[#252b42]">Rodney Stratton</h5>
-              <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-[#737373]">the quick fox jumps<br>over the lazy dog</p>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
 
-    <!-- CONTACT SECTION -->
-    <section class="bg-[#FAFAFA] font-montserrat">
-      <div class="bg-[#252B42] py-[50px] pb-[372px]">
-        <div class="container mx-auto px-8 xl:w-[1114px]">
-          <div class="-mx-[15px] flex flex-col lg:flex-row items-center">
-            <div class="lg:w-6/10 px-[15px]">
-              <div class="flex py-[50px]">
-                <div class="mb-[50px] lg:max-w-[465px]">
-                  <h2 class="mb-[15px] text-[40px] leading-[57px] font-bold tracking-[0.2px] text-white">We Have Branches All Over The World</h2>
-                  <p class="text-sm leading-[20px] font-medium tracking-[0.2px] text-white">The gradual accumulation of information about atomic and small-scale behaviour during the first quarter of the 20th century, which gave some indications about how small things do behave, produced an increasing confusion which was Heisenberg, and Born.</p>
-                </div>
-              </div>
-            </div>
-            <div class="lg:w-4/10 px-[15px]">
-              <div class="flex justify-end py-[50px]">
-                <img src="https://i.postimg.cc/ZKQJhFQ5/pngwing-1.png" alt="contact-img" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="-mt-[372px] pb-[50px]">
-        <div class="container mx-auto px-8 xl:w-[1114px]">
-          <div class="py-[50px]">
-            <div class="flex flex-col lg:flex-row grow bg-white">
-              <div class="lg:w-4/12 grow">
-                <img src="https://i.postimg.cc/NjgZknC5/cover-6.png" alt="" class="h-full" />
-              </div>
-              <div class="lg:w-8/12">
-                <div class="px-[50px] py-[40px]">
-                  <h2 class="mb-10 text-[40px] leading-[57px] font-bold tracking-[0.2px] text-[#252b42]">Get A Free Quote Here</h2>
-                  <!-- FORM -->
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
 <?php get_footer(); ?>
